@@ -1,0 +1,554 @@
+{
+  "name": "Turkmenistan",
+  "slug": "turkmenistan",
+  "iso2": "TM",
+  "accent": "#28AE66",
+  "capital": "Ashgabat",
+  "officialName": "Turkmenistan",
+  "tagline": "Ashgabat cabinet under President Serdar Berdimuhamedow",
+  "population": "≈7.1 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Turkmen"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Follows the Ashgabat Cabinet of Ministers under President Serdar Berdimuhamedow",
+    "Uses velayats, etraps and towns",
+    "Separates health, education and energy"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "internal",
+    "justice"
+  ],
+  "nationalFocus": "Clinic health books, school certificates, and the energy and finance ministries in Ashgabat.",
+  "geo": {
+    "levels": [
+      "Velayat",
+      "Etrap",
+      "Town"
+    ],
+    "regions": [
+      {
+        "name": "Ashgabat",
+        "districts": [
+          {
+            "name": "Ashgabat",
+            "areas": [
+              "Bagtyyarlyk",
+              "Kopetdag"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ahal",
+        "districts": [
+          {
+            "name": "Ak Bugday",
+            "areas": [
+              "Änew"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Balkan",
+        "districts": [
+          {
+            "name": "Balkanabat",
+            "areas": [
+              "Balkanabat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dashoguz",
+        "districts": [
+          {
+            "name": "Dashoguz",
+            "areas": [
+              "Dashoguz"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lebap",
+        "districts": [
+          {
+            "name": "Turkmenabat",
+            "areas": [
+              "Turkmenabat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mary",
+        "districts": [
+          {
+            "name": "Mary",
+            "areas": [
+              "Mary"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and head of government and chairs the Cabinet of Ministers.",
+  "executive": "Checked 2 December 2026: Serdar Berdimuhamedow is president of Turkmenistan and head of the Cabinet of Ministers in Ashgabat.",
+  "repoDescription": "Citizen desk for Turkmenistan following the Cabinet of Ministers in Ashgabat under President Serdar Berdimuhamedow, including health and education. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.turkmenistan.gov.tm/",
+    "https://www.mfa.gov.tm/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Medical Industry",
+      "icon": "HeartPulse",
+      "description": "Health and the medical industry run hospitals, the health book and pharmaceutical supply.",
+      "services": [
+        {
+          "name": "Health book",
+          "description": "Health book is handled by Ministry of Health and Medical Industry for a resident of Turkmenistan."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is handled by Ministry of Health and Medical Industry for a resident of Turkmenistan."
+        },
+        {
+          "name": "Pharmaceutical supply notice",
+          "description": "Pharmaceutical supply notice is handled by Ministry of Health and Medical Industry for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Health book does not show the applicant in Turkmenistan",
+        "Hospital referral was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health and Medical Industry record"
+      ],
+      "documentTips": [
+        "Start Health book only after the identity document matches the spelling held by Ministry of Health and Medical Industry.",
+        "Keep the receipt for Hospital referral; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Health book",
+          "steps": [
+            {
+              "title": "Confirm Health book",
+              "body": "Check that Ministry of Health and Medical Industry is the body that accepts Health book for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Health book. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Health book and save the reference number. Use it if you later ask about Pharmaceutical supply notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Education covers schools, examinations and diplomas. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education for a resident of Turkmenistan."
+        },
+        {
+          "name": "Examination session",
+          "description": "Examination session is handled by Ministry of Education for a resident of Turkmenistan."
+        },
+        {
+          "name": "Diploma verification",
+          "description": "Diploma verification is handled by Ministry of Education for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "School certificate does not show the applicant in Turkmenistan",
+        "Examination session was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start School certificate only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for Examination session; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School certificate",
+          "steps": [
+            {
+              "title": "Confirm School certificate",
+              "body": "Check that Ministry of Education is the body that accepts School certificate for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for School certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit School certificate and save the reference number. Use it if you later ask about Diploma verification."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economy",
+      "icon": "Banknote",
+      "description": "Finance and economy cover the budget, tax and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Finance and Economy for a resident of Turkmenistan."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance and Economy for a resident of Turkmenistan."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance and Economy for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in Turkmenistan",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance and Economy record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Finance and Economy.",
+        "Keep the receipt for Customs declaration; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Finance and Economy is the body that accepts Tax registration for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Turkmenistan."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Turkmenistan."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Turkmenistan",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal affairs covers the police, civil registration and internal documents. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Civil registration extract",
+          "description": "Civil registration extract is handled by Ministry of Internal Affairs for a resident of Turkmenistan."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Internal Affairs for a resident of Turkmenistan."
+        },
+        {
+          "name": "Internal document query",
+          "description": "Internal document query is handled by Ministry of Internal Affairs for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Civil registration extract does not show the applicant in Turkmenistan",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Affairs record"
+      ],
+      "documentTips": [
+        "Start Civil registration extract only after the identity document matches the spelling held by Ministry of Internal Affairs.",
+        "Keep the receipt for Police report; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil registration extract",
+          "steps": [
+            {
+              "title": "Confirm Civil registration extract",
+              "body": "Check that Ministry of Internal Affairs is the body that accepts Civil registration extract for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil registration extract. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil registration extract and save the reference number. Use it if you later ask about Internal document query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers the courts, notaries and legal publication. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Court filing",
+          "description": "Court filing is handled by Ministry of Justice for a resident of Turkmenistan."
+        },
+        {
+          "name": "Notary act",
+          "description": "Notary act is handled by Ministry of Justice for a resident of Turkmenistan."
+        },
+        {
+          "name": "Legal publication",
+          "description": "Legal publication is handled by Ministry of Justice for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Court filing does not show the applicant in Turkmenistan",
+        "Notary act was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court filing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Notary act; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court filing",
+          "steps": [
+            {
+              "title": "Confirm Court filing",
+              "body": "Check that Ministry of Justice is the body that accepts Court filing for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court filing and save the reference number. Use it if you later ask about Legal publication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "Agriculture covers cotton and wheat programmes, animal health and land used for farming.",
+      "services": [
+        {
+          "name": "Crop programme",
+          "description": "Crop programme is handled by Ministry of Agriculture for a resident of Turkmenistan."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Agriculture for a resident of Turkmenistan."
+        },
+        {
+          "name": "Farm land query",
+          "description": "Farm land query is handled by Ministry of Agriculture for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Crop programme does not show the applicant in Turkmenistan",
+        "Animal-health certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture record"
+      ],
+      "documentTips": [
+        "Start Crop programme only after the identity document matches the spelling held by Ministry of Agriculture.",
+        "Keep the receipt for Animal-health certificate; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Crop programme",
+          "steps": [
+            {
+              "title": "Confirm Crop programme",
+              "body": "Check that Ministry of Agriculture is the body that accepts Crop programme for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Crop programme. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Crop programme and save the reference number. Use it if you later ask about Farm land query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "Energy covers electricity and the gas sector that dominates the economy. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Energy for a resident of Turkmenistan."
+        },
+        {
+          "name": "Gas supply query",
+          "description": "Gas supply query is handled by Ministry of Energy for a resident of Turkmenistan."
+        },
+        {
+          "name": "Energy project notice",
+          "description": "Energy project notice is handled by Ministry of Energy for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection does not show the applicant in Turkmenistan",
+        "Gas supply query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy record"
+      ],
+      "documentTips": [
+        "Start Electricity connection only after the identity document matches the spelling held by Ministry of Energy.",
+        "Keep the receipt for Gas supply query; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection",
+              "body": "Check that Ministry of Energy is the body that accepts Electricity connection for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection and save the reference number. Use it if you later ask about Energy project notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "Defence directs the armed forces and military service records. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Military service record",
+          "description": "Military service record is handled by Ministry of Defence for a resident of Turkmenistan."
+        },
+        {
+          "name": "Recruitment enquiry",
+          "description": "Recruitment enquiry is handled by Ministry of Defence for a resident of Turkmenistan."
+        },
+        {
+          "name": "Service certificate",
+          "description": "Service certificate is handled by Ministry of Defence for a resident of Turkmenistan."
+        }
+      ],
+      "commonIssues": [
+        "Military service record does not show the applicant in Turkmenistan",
+        "Recruitment enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Military service record only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Recruitment enquiry; local counters in Turkmenistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service record",
+          "steps": [
+            {
+              "title": "Confirm Military service record",
+              "body": "Check that Ministry of Defence is the body that accepts Military service record for a resident of Turkmenistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Military service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Military service record and save the reference number. Use it if you later ask about Service certificate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
